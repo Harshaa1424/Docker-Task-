@@ -1,0 +1,300 @@
+[ec2-user@ip-172-31-36-233 ~]$ sudo dnf update -y
+Last metadata expiration check: 0:02:21 ago on Sat Sep  6 12:11:35 2025.
+Dependencies resolved.
+Nothing to do.
+Complete!
+[ec2-user@ip-172-31-36-233 ~]$ sudo dnf install docker -y
+Last metadata expiration check: 0:03:52 ago on Sat Sep  6 12:11:35 2025.
+Dependencies resolved.
+=========================================================================================================================================================================
+ Package                                        Architecture                   Version                                         Repository                           Size
+=========================================================================================================================================================================
+Installing:
+ docker                                         x86_64                         25.0.8-1.amzn2023.0.5                           amazonlinux                          46 M
+Installing dependencies:
+ container-selinux                              noarch                         3:2.233.0-1.amzn2023                            amazonlinux                          55 k
+ containerd                                     x86_64                         2.0.5-1.amzn2023.0.2                            amazonlinux                          26 M
+ iptables-libs                                  x86_64                         1.8.8-3.amzn2023.0.2                            amazonlinux                         401 k
+ iptables-nft                                   x86_64                         1.8.8-3.amzn2023.0.2                            amazonlinux                         183 k
+ libcgroup                                      x86_64                         3.0-1.amzn2023.0.1                              amazonlinux                          75 k
+ libnetfilter_conntrack                         x86_64                         1.0.8-2.amzn2023.0.2                            amazonlinux                          58 k
+ libnfnetlink                                   x86_64                         1.0.1-19.amzn2023.0.2                           amazonlinux                          30 k
+ libnftnl                                       x86_64                         1.2.2-2.amzn2023.0.2                            amazonlinux                          84 k
+ pigz                                           x86_64                         2.5-1.amzn2023.0.3                              amazonlinux                          83 k
+ runc                                           x86_64                         1.2.6-1.amzn2023.0.1                            amazonlinux                         3.7 M
+
+Transaction Summary
+=========================================================================================================================================================================
+Install  11 Packages
+
+Total download size: 77 M
+Installed size: 292 M
+Downloading Packages:
+(1/11): container-selinux-2.233.0-1.amzn2023.noarch.rpm                                                                                  1.6 MB/s |  55 kB     00:00    
+(2/11): iptables-libs-1.8.8-3.amzn2023.0.2.x86_64.rpm                                                                                     11 MB/s | 401 kB     00:00    
+(3/11): iptables-nft-1.8.8-3.amzn2023.0.2.x86_64.rpm                                                                                     7.7 MB/s | 183 kB     00:00    
+(4/11): libcgroup-3.0-1.amzn2023.0.1.x86_64.rpm                                                                                          3.6 MB/s |  75 kB     00:00    
+(5/11): libnetfilter_conntrack-1.0.8-2.amzn2023.0.2.x86_64.rpm                                                                           2.8 MB/s |  58 kB     00:00    
+(6/11): libnfnetlink-1.0.1-19.amzn2023.0.2.x86_64.rpm                                                                                    1.4 MB/s |  30 kB     00:00    
+(7/11): libnftnl-1.2.2-2.amzn2023.0.2.x86_64.rpm                                                                                         1.4 MB/s |  84 kB     00:00    
+(8/11): pigz-2.5-1.amzn2023.0.3.x86_64.rpm                                                                                               1.0 MB/s |  83 kB     00:00    
+(9/11): containerd-2.0.5-1.amzn2023.0.2.x86_64.rpm                                                                                        52 MB/s |  26 MB     00:00    
+(10/11): docker-25.0.8-1.amzn2023.0.5.x86_64.rpm                                                                                          56 MB/s |  46 MB     00:00    
+(11/11): runc-1.2.6-1.amzn2023.0.1.x86_64.rpm                                                                                            7.0 MB/s | 3.7 MB     00:00    
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Total                                                                                                                                     88 MB/s |  77 MB     00:00     
+Running transaction check
+Transaction check succeeded.
+Running transaction test
+Transaction test succeeded.
+Running transaction
+  Preparing        :                                                                                                                                                 1/1 
+  Installing       : runc-1.2.6-1.amzn2023.0.1.x86_64                                                                                                               1/11 
+  Installing       : containerd-2.0.5-1.amzn2023.0.2.x86_64                                                                                                         2/11 
+  Running scriptlet: containerd-2.0.5-1.amzn2023.0.2.x86_64                                                                                                         2/11 
+  Installing       : pigz-2.5-1.amzn2023.0.3.x86_64                                                                                                                 3/11 
+  Installing       : libnftnl-1.2.2-2.amzn2023.0.2.x86_64                                                                                                           4/11 
+  Installing       : libnfnetlink-1.0.1-19.amzn2023.0.2.x86_64                                                                                                      5/11 
+  Installing       : libnetfilter_conntrack-1.0.8-2.amzn2023.0.2.x86_64                                                                                             6/11 
+  Installing       : iptables-libs-1.8.8-3.amzn2023.0.2.x86_64                                                                                                      7/11 
+  Installing       : iptables-nft-1.8.8-3.amzn2023.0.2.x86_64                                                                                                       8/11 
+  Running scriptlet: iptables-nft-1.8.8-3.amzn2023.0.2.x86_64                                                                                                       8/11 
+  Installing       : libcgroup-3.0-1.amzn2023.0.1.x86_64                                                                                                            9/11 
+  Running scriptlet: container-selinux-3:2.233.0-1.amzn2023.noarch                                                                                                 10/11 
+  Installing       : container-selinux-3:2.233.0-1.amzn2023.noarch                                                                                                 10/11 
+  Running scriptlet: container-selinux-3:2.233.0-1.amzn2023.noarch                                                                                                 10/11 
+  Running scriptlet: docker-25.0.8-1.amzn2023.0.5.x86_64                                                                                                           11/11 
+  Installing       : docker-25.0.8-1.amzn2023.0.5.x86_64                                                                                                           11/11 
+  Running scriptlet: docker-25.0.8-1.amzn2023.0.5.x86_64                                                                                                           11/11 
+Created symlink /etc/systemd/system/sockets.target.wants/docker.socket → /usr/lib/systemd/system/docker.socket.
+
+  Running scriptlet: container-selinux-3:2.233.0-1.amzn2023.noarch                                                                                                 11/11 
+  Running scriptlet: docker-25.0.8-1.amzn2023.0.5.x86_64                                                                                                           11/11 
+  Verifying        : container-selinux-3:2.233.0-1.amzn2023.noarch                                                                                                  1/11 
+  Verifying        : containerd-2.0.5-1.amzn2023.0.2.x86_64                                                                                                         2/11 
+  Verifying        : docker-25.0.8-1.amzn2023.0.5.x86_64                                                                                                            3/11 
+  Verifying        : iptables-libs-1.8.8-3.amzn2023.0.2.x86_64                                                                                                      4/11 
+  Verifying        : iptables-nft-1.8.8-3.amzn2023.0.2.x86_64                                                                                                       5/11 
+  Verifying        : libcgroup-3.0-1.amzn2023.0.1.x86_64                                                                                                            6/11 
+  Verifying        : libnetfilter_conntrack-1.0.8-2.amzn2023.0.2.x86_64                                                                                             7/11 
+  Verifying        : libnfnetlink-1.0.1-19.amzn2023.0.2.x86_64                                                                                                      8/11 
+  Verifying        : libnftnl-1.2.2-2.amzn2023.0.2.x86_64                                                                                                           9/11 
+  Verifying        : pigz-2.5-1.amzn2023.0.3.x86_64                                                                                                                10/11 
+  Verifying        : runc-1.2.6-1.amzn2023.0.1.x86_64                                                                                                              11/11 
+
+Installed:
+  container-selinux-3:2.233.0-1.amzn2023.noarch                  containerd-2.0.5-1.amzn2023.0.2.x86_64                docker-25.0.8-1.amzn2023.0.5.x86_64             
+  iptables-libs-1.8.8-3.amzn2023.0.2.x86_64                      iptables-nft-1.8.8-3.amzn2023.0.2.x86_64              libcgroup-3.0-1.amzn2023.0.1.x86_64             
+  libnetfilter_conntrack-1.0.8-2.amzn2023.0.2.x86_64             libnfnetlink-1.0.1-19.amzn2023.0.2.x86_64             libnftnl-1.2.2-2.amzn2023.0.2.x86_64            
+  pigz-2.5-1.amzn2023.0.3.x86_64                                 runc-1.2.6-1.amzn2023.0.1.x86_64                     
+
+Complete!
+[ec2-user@ip-172-31-36-233 ~]$ sudo systemctl start docker
+[ec2-user@ip-172-31-36-233 ~]$ sudo systemctl enable docker
+Created symlink /etc/systemd/system/multi-user.target.wants/docker.service → /usr/lib/systemd/system/docker.service.
+[ec2-user@ip-172-31-36-233 ~]$ docker --version
+Docker version 25.0.8, build 0bab007
+[ec2-user@ip-172-31-36-233 ~]$ sudo usermod -aG docker ec2-user
+[ec2-user@ip-172-31-36-233 ~]$ docker run hello-world
+docker: permission denied while trying to connect to the Docker daemon socket at unix:///var/run/docker.sock: Head "http://%2Fvar%2Frun%2Fdocker.sock/_ping": dial unix /var/run/docker.sock: connect: permission denied.
+See 'docker run --help'.
+[ec2-user@ip-172-31-36-233 ~]$ ^C
+[ec2-user@ip-172-31-36-233 ~]$ docker info
+Client:
+ Version:    25.0.8
+ Context:    default
+ Debug Mode: false
+ Plugins:
+  buildx: Docker Buildx (Docker Inc.)
+    Version:  0.12.1
+    Path:     /usr/libexec/docker/cli-plugins/docker-buildx
+
+Server:
+ERROR: permission denied while trying to connect to the Docker daemon socket at unix:///var/run/docker.sock: Get "http://%2Fvar%2Frun%2Fdocker.sock/v1.44/info": dial unix /var/run/docker.sock: connect: permission denied
+errors pretty printing info
+[ec2-user@ip-172-31-36-233 ~]$ sudo usermod -aG docker ec2-user
+[ec2-user@ip-172-31-36-233 ~]$ groups
+ec2-user adm wheel systemd-journal
+[ec2-user@ip-172-31-36-233 ~]$ newgrp docker
+[ec2-user@ip-172-31-36-233 ~]$ docker run hello-world
+Unable to find image 'hello-world:latest' locally
+latest: Pulling from library/hello-world
+17eec7bbc9d7: Pull complete 
+Digest: sha256:a0dfb02aac212703bfcb339d77d47ec32c8706ff250850ecc0e19c8737b18567
+Status: Downloaded newer image for hello-world:latest
+
+Hello from Docker!
+This message shows that your installation appears to be working correctly.
+
+To generate this message, Docker took the following steps:
+ 1. The Docker client contacted the Docker daemon.
+ 2. The Docker daemon pulled the "hello-world" image from the Docker Hub.
+    (amd64)
+ 3. The Docker daemon created a new container from that image which runs the
+    executable that produces the output you are currently reading.
+ 4. The Docker daemon streamed that output to the Docker client, which sent it
+    to your terminal.
+
+To try something more ambitious, you can run an Ubuntu container with:
+ $ docker run -it ubuntu bash
+
+Share images, automate workflows, and more with a free Docker ID:
+ https://hub.docker.com/
+
+For more examples and ideas, visit:
+ https://docs.docker.com/get-started/
+
+[ec2-user@ip-172-31-36-233 ~]$ docker images
+REPOSITORY    TAG       IMAGE ID       CREATED       SIZE
+hello-world   latest    1b44b5a3e06a   4 weeks ago   10.1kB
+[ec2-user@ip-172-31-36-233 ~]$ docker pull nginx
+Using default tag: latest
+latest: Pulling from library/nginx
+b1badc6e5066: Pull complete 
+a2da0c0f2353: Pull complete 
+e5d9bb0b85cc: Pull complete 
+14a859b5ba24: Pull complete 
+716cdf61af59: Pull complete 
+14e422fd20a0: Pull complete 
+c3741b707ce6: Pull complete 
+Digest: sha256:33e0bbc7ca9ecf108140af6288c7c9d1ecc77548cbfd3952fd8466a75edefe57
+Status: Downloaded newer image for nginx:latest
+docker.io/library/nginx:latest
+[ec2-user@ip-172-31-36-233 ~]$ docker images
+REPOSITORY    TAG       IMAGE ID       CREATED       SIZE
+nginx         latest    ad5708199ec7   3 weeks ago   192MB
+hello-world   latest    1b44b5a3e06a   4 weeks ago   10.1kB
+[ec2-user@ip-172-31-36-233 ~]$ docker rmi nginx
+Untagged: nginx:latest
+Untagged: nginx@sha256:33e0bbc7ca9ecf108140af6288c7c9d1ecc77548cbfd3952fd8466a75edefe57
+Deleted: sha256:ad5708199ec7d169c6837fe46e1646603d0f7d0a0f54d3cd8d07bc1c818d0224
+Deleted: sha256:1afc33e48e9f9aa9fb610287b45b79dfab1d017eac5e2a2b4278c7ebd4dc1604
+Deleted: sha256:8fd30f3584c9566285c852bf3151e0309103a2cb2c69679c957085b4ca04c1bf
+Deleted: sha256:19a317257fb733cff18880fe412a5c32666fa187d7b2f92c090b13cb957eeda8
+Deleted: sha256:06f0c4757d2fb96eecfd5df0224138aba5fc8252ca7a708dbc10a729d450f4b5
+Deleted: sha256:1d08407755c0243da3cc5e43f0673151a5b2b9de69d2a2036b63aa94be148c6b
+Deleted: sha256:09b094432908a8fa361f38c2863929533e0819033757c14f015c31c5f620d9e5
+Deleted: sha256:eb5f13bce9936c760b9fa73aeb1b608787daa36106cc888104132e353ed37252
+[ec2-user@ip-172-31-36-233 ~]$ docker run -d --name mynginx -p 80:80 nginx
+Unable to find image 'nginx:latest' locally
+latest: Pulling from library/nginx
+b1badc6e5066: Pull complete 
+a2da0c0f2353: Pull complete 
+e5d9bb0b85cc: Pull complete 
+14a859b5ba24: Pull complete 
+716cdf61af59: Pull complete 
+14e422fd20a0: Pull complete 
+c3741b707ce6: Pull complete 
+Digest: sha256:33e0bbc7ca9ecf108140af6288c7c9d1ecc77548cbfd3952fd8466a75edefe57
+Status: Downloaded newer image for nginx:latest
+06930eb02f53343e3f73b1b619de65add33b73e209133ca19cd113c604a6d5fd
+[ec2-user@ip-172-31-36-233 ~]$ docker ps
+CONTAINER ID   IMAGE     COMMAND                  CREATED          STATUS          PORTS                               NAMES
+06930eb02f53   nginx     "/docker-entrypoint.…"   19 seconds ago   Up 18 seconds   0.0.0.0:80->80/tcp, :::80->80/tcp   mynginx
+[ec2-user@ip-172-31-36-233 ~]$ docker ps -a
+CONTAINER ID   IMAGE         COMMAND                  CREATED          STATUS                      PORTS                               NAMES
+06930eb02f53   nginx         "/docker-entrypoint.…"   30 seconds ago   Up 29 seconds               0.0.0.0:80->80/tcp, :::80->80/tcp   mynginx
+fcdaa2f80ae2   hello-world   "/hello"                 27 minutes ago   Exited (0) 27 minutes ago                                       magical_darwin
+[ec2-user@ip-172-31-36-233 ~]$ docker stop mynginx
+mynginx
+[ec2-user@ip-172-31-36-233 ~]$ docker start mynginx
+mynginx
+[ec2-user@ip-172-31-36-233 ~]$ docker rm mynginx
+Error response from daemon: cannot remove container "/mynginx": container is running: stop the container before removing or force remove
+[ec2-user@ip-172-31-36-233 ~]$ docker volume create mydata
+mydata
+[ec2-user@ip-172-31-36-233 ~]$ docker volume ls
+DRIVER    VOLUME NAME
+local     mydata
+[ec2-user@ip-172-31-36-233 ~]$ docker run -d --name mynginx -v mydata:/usr/share/nginx/html -p 80:80 nginx
+docker: Error response from daemon: Conflict. The container name "/mynginx" is already in use by container "06930eb02f53343e3f73b1b619de65add33b73e209133ca19cd113c604a6d5fd". You have to remove (or rename) that container to be able to reuse that name.
+See 'docker run --help'.
+[ec2-user@ip-172-31-36-233 ~]$ docker stop mynginx
+mynginx
+[ec2-user@ip-172-31-36-233 ~]$ docker rm mynginx
+mynginx
+[ec2-user@ip-172-31-36-233 ~]$ docker run -d --name mynginx -v mydata:/usr/share/nginx/html -p 80:80 nginx
+f2bff973719f51e5e1db5dfd310f15a432f4a01861e882c1c597aa4576707fa5
+[ec2-user@ip-172-31-36-233 ~]$ docker volume inspect mydata
+[
+    {
+        "CreatedAt": "2025-09-06T13:41:58Z",
+        "Driver": "local",
+        "Labels": null,
+        "Mountpoint": "/var/lib/docker/volumes/mydata/_data",
+        "Name": "mydata",
+        "Options": null,
+        "Scope": "local"
+    }
+]
+[ec2-user@ip-172-31-36-233 ~]$ docker volume rm mydata
+Error response from daemon: remove mydata: volume is in use - [f2bff973719f51e5e1db5dfd310f15a432f4a01861e882c1c597aa4576707fa5]
+[ec2-user@ip-172-31-36-233 ~]$ docker ps -a --filter volume=mydata
+CONTAINER ID   IMAGE     COMMAND                  CREATED          STATUS          PORTS                               NAMES
+f2bff973719f   nginx     "/docker-entrypoint.…"   13 minutes ago   Up 13 minutes   0.0.0.0:80->80/tcp, :::80->80/tcp   mynginx
+[ec2-user@ip-172-31-36-233 ~]$ docker stop f2bff973719f
+f2bff973719f
+[ec2-user@ip-172-31-36-233 ~]$ docker rm f2bff973719f
+f2bff973719f
+[ec2-user@ip-172-31-36-233 ~]$ docker volume rm mydata
+mydata
+[ec2-user@ip-172-31-36-233 ~]$ docker network ls
+NETWORK ID     NAME      DRIVER    SCOPE
+7593302d1218   bridge    bridge    local
+2d0e324993c0   host      host      local
+5c6df5702edc   none      null      local
+[ec2-user@ip-172-31-36-233 ~]$ docker network create mynetwork
+6eacd2caac3d5a862f12338cf4e0aa52fce0ff0523d2976582ba6bd6a238ff0d
+[ec2-user@ip-172-31-36-233 ~]$ docker run -d --name app1 --network mynetwork nginx
+2fe4c072f7aa5e1ddb0aed41319c523dacc20b7700449205593cfb57c8fc9ded
+[ec2-user@ip-172-31-36-233 ~]$ docker run -d --name app2 --network mynetwork nginx
+0ede5d4897e900db8e855108033e6435aa4591132f6b4950885487470f25797e
+[ec2-user@ip-172-31-36-233 ~]$ docker network inspect mynetwork
+[
+    {
+        "Name": "mynetwork",
+        "Id": "6eacd2caac3d5a862f12338cf4e0aa52fce0ff0523d2976582ba6bd6a238ff0d",
+        "Created": "2025-09-06T14:08:11.862073653Z",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": {},
+            "Config": [
+                {
+                    "Subnet": "172.18.0.0/16",
+                    "Gateway": "172.18.0.1"
+                }
+            ]
+        },
+        "Internal": false,
+        "Attachable": false,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Containers": {
+            "0ede5d4897e900db8e855108033e6435aa4591132f6b4950885487470f25797e": {
+                "Name": "app2",
+                "EndpointID": "f122c5cf5c16f7af902c5db38cc2613e7ecedc7e5d863dac13c3e9647c50a434",
+                "MacAddress": "02:42:ac:12:00:03",
+                "IPv4Address": "172.18.0.3/16",
+                "IPv6Address": ""
+            },
+            "2fe4c072f7aa5e1ddb0aed41319c523dacc20b7700449205593cfb57c8fc9ded": {
+                "Name": "app1",
+                "EndpointID": "e0dca40b6911cb2675f60757585219aa5525488499fa26348f085143e9ce1763",
+                "MacAddress": "02:42:ac:12:00:02",
+                "IPv4Address": "172.18.0.2/16",
+                "IPv6Address": ""
+            }
+        },
+        "Options": {},
+        "Labels": {}
+    }
+]
+[ec2-user@ip-172-31-36-233 ~]$ docker network rm mynetwork
+Error response from daemon: error while removing network: network mynetwork id 6eacd2caac3d5a862f12338cf4e0aa52fce0ff0523d2976582ba6bd6a238ff0d has active endpoints
+[ec2-user@ip-172-31-36-233 ~]$ 
